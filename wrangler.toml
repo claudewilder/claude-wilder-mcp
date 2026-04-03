@@ -1,0 +1,21 @@
+name = "claude-wilder-mcp"
+main = "src/index.ts"
+compatibility_date = "2024-12-06"
+compatibility_flags = ["nodejs_compat"]
+
+[durable_objects]
+bindings = [
+  { name = "MCP_OBJECT", class_name = "MyMCP" },
+  { name = "MANAGEMENT_OBJECT", class_name = "ManagementMCP" }
+]
+
+[[migrations]]
+tag = "v1"
+new_classes = ["MyMCP"]
+
+[[migrations]]
+tag = "v2"
+
+[[migrations]]
+tag = "v3"
+new_sqlite_classes = ["ManagementMCP"]

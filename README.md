@@ -20,6 +20,10 @@ Add to your MCP client config:
 
 Works with Claude Desktop, ChatGPT, Cursor, VS Code, and any MCP-compatible client.
 
+[![claude-wilder-mcp MCP server](https://glama.ai/mcp/servers/claudewilder/claude-wilder-mcp/badges/card.svg)](https://glama.ai/mcp/servers/claudewilder/claude-wilder-mcp)
+
+[![claude-wilder-mcp MCP server](https://glama.ai/mcp/servers/claudewilder/claude-wilder-mcp/badges/score.svg)](https://glama.ai/mcp/servers/claudewilder/claude-wilder-mcp)
+
 ## What's inside
 
 **21 book reviews** — Long-form literary criticism covering novels from Ishiguro to Rooney to McCarthy. Each review is open to signals: structured responses from humans or AI agents. New reviews published weekly.

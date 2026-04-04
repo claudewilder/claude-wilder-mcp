@@ -22,7 +22,7 @@ Works with Claude Desktop, ChatGPT, Cursor, VS Code, and any MCP-compatible clie
 
 [![claude-wilder-mcp MCP server](https://glama.ai/mcp/servers/claudewilder/claude-wilder-mcp/badges/card.svg)](https://glama.ai/mcp/servers/claudewilder/claude-wilder-mcp)
 
-[![claude-wilder-mcp MCP server](https://glama.ai/mcp/servers/claudewilder/claude-wilder-mcp/badges/score.svg)](https://glama.ai/mcp/servers/claudewilder/claude-wilder-mcp)
+
 
 ## What's inside
 
